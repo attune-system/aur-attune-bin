@@ -1,6 +1,6 @@
 pkgbase = attune-bin
 	pkgdesc = Attune command-line interface and MCP server
-	pkgver = 0.11.1
+	pkgver = 0.11.2
 	pkgrel = 1
 	url = https://github.com/attune-system/attune
 	arch = x86_64
@@ -8,9 +8,9 @@ pkgbase = attune-bin
 	license = Apache-2.0
 	provides = attune
 	conflicts = attune
-	source_x86_64 = attune_0.11.1_linux_amd64.tar.gz::https://github.com/attune-system/attune/releases/download/v0.11.1/attune_0.11.1_linux_amd64.tar.gz
-	sha256sums_x86_64 = 7709d939a9a92596e7edd437c176cf5aa3db68bfa98b33db0bdc5a4b2f034d3d
-	source_aarch64 = attune_0.11.1_linux_arm64.tar.gz::https://github.com/attune-system/attune/releases/download/v0.11.1/attune_0.11.1_linux_arm64.tar.gz
-	sha256sums_aarch64 = 142e7eac91b19176e986ede0ad4542f86a01ef190ba5d889ff12d56f3a00d433
+	source_x86_64 = attune_0.11.2_linux_amd64.tar.gz::https://github.com/attune-system/attune/releases/download/v0.11.2/attune_0.11.2_linux_amd64.tar.gz
+	sha256sums_x86_64 = b7b1fe4ec9ccefab0bee5dd4c9624358573b36e8cb5f5b4f12513fa22ecb8c5f
+	source_aarch64 = attune_0.11.2_linux_arm64.tar.gz::https://github.com/attune-system/attune/releases/download/v0.11.2/attune_0.11.2_linux_arm64.tar.gz
+	sha256sums_aarch64 = 16609941eae7f0e4c049a64bbc359aed6c0432f461b83c4d652b4092bb040b1d
 
 pkgname = attune-bin
