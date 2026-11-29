@@ -1,6 +1,6 @@
 # Maintained by the release workflow. Do not publish this template to AUR.
 pkgname=attune-bin
-pkgver=0.11.1
+pkgver=0.11.2
 pkgrel=1
 pkgdesc='Attune command-line interface and MCP server'
 arch=('x86_64' 'aarch64')
@@ -9,9 +9,9 @@ license=('Apache-2.0')
 provides=('attune')
 conflicts=('attune')
 source_x86_64=("attune_${pkgver}_linux_amd64.tar.gz::https://github.com/attune-system/attune/releases/download/v${pkgver}/attune_${pkgver}_linux_amd64.tar.gz")
-sha256sums_x86_64=('7709d939a9a92596e7edd437c176cf5aa3db68bfa98b33db0bdc5a4b2f034d3d')
+sha256sums_x86_64=('b7b1fe4ec9ccefab0bee5dd4c9624358573b36e8cb5f5b4f12513fa22ecb8c5f')
 source_aarch64=("attune_${pkgver}_linux_arm64.tar.gz::https://github.com/attune-system/attune/releases/download/v${pkgver}/attune_${pkgver}_linux_arm64.tar.gz")
-sha256sums_aarch64=('142e7eac91b19176e986ede0ad4542f86a01ef190ba5d889ff12d56f3a00d433')
+sha256sums_aarch64=('16609941eae7f0e4c049a64bbc359aed6c0432f461b83c4d652b4092bb040b1d')
 
 package() {
   install -Dm755 "$srcdir/attune" "$pkgdir/usr/bin/attune"
